@@ -1,0 +1,11 @@
+Current Date
+Format Date  (edit via the right arrow)
+  Date Format: Custom
+  Format String: MMMM d, yyyy
+  Locale: Default
+Show Notification 
+  Notification contents: Starting your practice for today. You'll get 3 prompts throughout the day. Try this activity daily for two weeks. See if you see any changes! You can learn more at this link: https://ggia.berkeley.edu/practice/three-good-things 
+  (edit notification via R arrow)
+  Title: Three Good Things
+  Play Sound (Check Yes)
+  Attachment: Choose variable
